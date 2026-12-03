@@ -28,17 +28,6 @@ let sample =
     ; slug = "bonsai-first-note"
     ; translation_key = "bonsai-first-note"
     }
-  ; { title = "外出前的第一条记录"
-    ; area = Content_area.Essays
-    ; locale = Locale.Zh_hans
-    ; category = "notes"
-    ; subcategory = "daily"
-    ; date = date_exn "2026-09-01"
-    ; tags = [ "随记"; "外出" ]
-    ; summary = "这是一篇中文区的占位随记。"
-    ; slug = "first-travel-note"
-    ; translation_key = "first-travel-note"
-    }
   ]
 ;;
 
